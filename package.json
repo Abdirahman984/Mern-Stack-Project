@@ -5,6 +5,7 @@
   "main": "script.js",
   "scripts": {
     "server": " nodemon Backend/script.js",
+    "start": " node Backend/script.js",
     "client": "npm run dev --prefix Frontend",
     "build" : "npm install && npm install --prefix Frontend --production=false && npm run build",
     "dev": "concurrently \"npm run server\" \"npm run client\""
