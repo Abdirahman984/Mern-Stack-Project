@@ -37,15 +37,17 @@ app.get('/api/healthy', (req, res) => {
 })
 
 // production 
-if(process.env.NODE_ENV === 'production'){
+if (process.env.NODE_ENV === 'production') {
     const _dirname = path.dirname(fileURLToPath(import.meta.url))
     app.use(express.static(path.join(_dirname, '../Frontend/dist')))
+
+    // server the frontend 
+    app.get(/.*/, (req, res) => {
+        res.send(path.join(__dirname, '..', 'Frontend', 'dist', 'index.html'))
+    })
+
 }
 
-// server the frontend 
-app.get(/.*/, (req, res) => {
-    res.send(path.join(__dirname, '..', 'Frontend', 'dist'))
-})
 
 
 app.use('/Api/docs', swaggerUi.serve, swaggerUi.setup(swaggerSpec))
