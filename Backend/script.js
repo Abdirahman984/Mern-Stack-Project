@@ -38,12 +38,12 @@ app.get('/api/healthy', (req, res) => {
 
 // production 
 if (process.env.NODE_ENV === 'production') {
-    const _dirname = path.dirname(fileURLToPath(import.meta.url))
-    app.use(express.static(path.join(_dirname, '../Frontend/dist')))
+    const __dirname = path.dirname(fileURLToPath(import.meta.url))
+    app.use(express.static(path.join(__dirname, '../Frontend/dist')))
 
     // server the frontend 
     app.get(/.*/, (req, res) => {
-        res.send(path.join(__dirname, '..', 'Frontend', 'dist', 'index.html'))
+        res.sendFile(path.join(__dirname, '..', 'Frontend', 'dist', 'index.html'))
     })
 
 }
