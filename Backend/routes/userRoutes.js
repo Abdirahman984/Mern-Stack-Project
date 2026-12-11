@@ -1,7 +1,7 @@
 import express from 'express'
-import { getUsers, getUserInfo, create, update, deleteUser } from '../Controllers/userControllers.js';
+import { getUsers, getUserInfo, create, update, deleteUser } from '../controllers/userControllers.js';
 import { validateSchema } from '../MiddleWare/validateSchema.js';
-import { createUserSchema } from '../Schemas/validation.js';
+import { createUserSchema } from '../schemas/validation.js';
 
 const router = express.Router();
 
