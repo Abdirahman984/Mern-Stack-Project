@@ -1,5 +1,5 @@
 import User from '../models/User.js'
-import { generateToken } from '../Utills/generateToken.js';
+import { generateToken } from '../utills/generateToken.js';
 
 // Register 
 export const register = async (req, res, next) => {

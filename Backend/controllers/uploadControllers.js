@@ -1,4 +1,4 @@
-import cloudinary from "../Utills/cloudinary.js";
+import cloudinary from "../utills/cloudinary.js";
 
 export const uploadStream = (req, res, next) => {
     if (!req.file) return res.status(404).json({ message: 'no file uploaded' })
