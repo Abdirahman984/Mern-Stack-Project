@@ -72,7 +72,7 @@ app.use(errorHandler)
 
 
 mongoose.connect(process.env.NODE_ENV === 'development' ?
-    process.env.MONGO_URI_DEV : MONGODB_URL_PRO)
+    process.env.MONGO_URI_DEV : process.env.MONGODB_URL_PRO)
     .then(() => console.log("✅ MONGOSE IS CONNECTED SUCCESSFULLY"))
     .catch((error) => console.log("❌ ERROR OCCURED MONGOOSE IS NOT CONNECTED", error))
 
