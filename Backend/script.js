@@ -2,10 +2,10 @@ import express from 'express'
 const app = express();
 import path from 'path';
 import { fileURLToPath } from 'url';
-import userRoutes from './Routes/userRoutes.js'
-import authRoutes from './Routes/authRouter.js'
-import adminRoutes from './Routes/adminRouter.js'
-import uploadRoutes from './Routes/uploadRouter.js'
+import userRoutes from './routes/userr.js'
+import authRoutes from './routes/authRouter.js'
+import adminRoutes from './routes/adminRouter.js'
+import uploadRoutes from './routes/uploadRouter.js'
 import taskRoutes from './routes/taskRouter.js'
 import dotenv from 'dotenv'
 import helmet from 'helmet';
@@ -18,7 +18,7 @@ import { logger } from './MiddleWare/logger.js';
 import { notfound } from './MiddleWare/notfound.js';
 import { errorHandler } from './MiddleWare/errorHandler.js';
 import swaggerUi from 'swagger-ui-express'
-import { swaggerSpec } from './Utills/swagger.js';
+import { swaggerSpec } from './utills/swagger.js';
 import { limiter } from './MiddleWare/rate-limit.js';
 
 app.use(cors({
