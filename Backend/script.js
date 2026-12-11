@@ -2,7 +2,7 @@ import express from 'express'
 const app = express();
 import path from 'path';
 import { fileURLToPath } from 'url';
-import userRoutes from './routes/userr.js'
+import userRoutes from './routes/userRoutes.js'
 import authRoutes from './routes/authRouter.js'
 import adminRoutes from './routes/adminRouter.js'
 import uploadRoutes from './routes/uploadRouter.js'
