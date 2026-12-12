@@ -36,9 +36,19 @@ app.get('/api/healthy', (req, res) => {
     res.send("server is running perfect 😪")
 })
 
-
-
 app.use('/Api/docs', swaggerUi.serve, swaggerUi.setup(swaggerSpec))
+
+app.use('/Api/users', userRoutes)
+app.use('/Api/auth', authRoutes)
+app.use('/Api/admin', adminRoutes)
+app.use('/Api/upload', uploadRoutes)
+app.use('/Api/tasks', taskRoutes)
+
+app.use(morgan('combined'))
+
+if (process.env.NODE_ENV === 'development') {
+    app.use(morgan('dev'));
+}
 
 // production 
 if (process.env.NODE_ENV === 'production') {
@@ -51,22 +61,6 @@ if (process.env.NODE_ENV === 'production') {
     })
 
 }
-
-
-
-app.use('/Api/users', userRoutes)
-app.use('/Api/auth', authRoutes)
-app.use('/Api/admin', adminRoutes)
-app.use('/Api/upload', uploadRoutes)
-app.use('/Api/tasks', taskRoutes)
-
-app.use(morgan('combined'))
-
-
-if (process.env.NODE_ENV === 'development') {
-    app.use(morgan('dev'));
-}
-
 
 app.use(notfound)
 app.use(errorHandler)
