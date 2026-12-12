@@ -43,7 +43,7 @@ if (process.env.NODE_ENV === 'production') {
 
     // server the frontend 
     app.get(/.*/, (req, res) => {
-        res.send(path.join(__dirname, '..', 'Frontend', 'dist', 'index.html'))
+        res.sendFile(path.join(__dirname, '..', 'Frontend', 'dist', 'index.html'))
     })
 
 }
