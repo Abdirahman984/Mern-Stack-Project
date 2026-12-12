@@ -1,7 +1,7 @@
 import axios from "axios";
 import useAuthStore from "../Zustand/zustand";
 
-const API_URL = "http://localhost:3000/Api"
+const API_URL = "https://backend-projects-2-0b6c.onrender.com"
 
 const api = axios.create({
     baseURL: API_URL,
