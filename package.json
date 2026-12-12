@@ -7,7 +7,7 @@
     "server": " nodemon Backend/script.js",
     "start": " node Backend/script.js",
     "client": "npm run dev --prefix Frontend",
-    "build": "npm install && npm install --prefix Frontend --production=false ",
+    "build": "npm install && npm install --prefix Frontend --production=false && npm run build --prefix Frontend",
     "dev": "concurrently \"npm run server\" \"npm run client\""
   },
   "keywords": [],
