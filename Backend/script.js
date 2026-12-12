@@ -36,6 +36,10 @@ app.get('/api/healthy', (req, res) => {
     res.send("server is running perfect 😪")
 })
 
+
+
+app.use('/Api/docs', swaggerUi.serve, swaggerUi.setup(swaggerSpec))
+
 // production 
 if (process.env.NODE_ENV === 'production') {
     const __dirname = path.dirname(fileURLToPath(import.meta.url))
@@ -49,8 +53,6 @@ if (process.env.NODE_ENV === 'production') {
 }
 
 
-
-app.use('/Api/docs', swaggerUi.serve, swaggerUi.setup(swaggerSpec))
 
 app.use('/Api/users', userRoutes)
 app.use('/Api/auth', authRoutes)
