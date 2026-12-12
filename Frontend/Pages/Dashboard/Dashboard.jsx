@@ -32,7 +32,7 @@ const Dashboard = () => {
     }
 
     const taskQuerry = useQuery({
-        queryKey: ['/tasks'],
+        queryKey: ['tasks'],
         queryFn: async () => {
             const response = await api.get('/tasks')
             return response.data
