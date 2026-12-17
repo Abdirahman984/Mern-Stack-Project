@@ -1,7 +1,7 @@
 import axios from "axios";
 import useAuthStore from "../AuthStore/authStore";
 
-const API_URL = "http://localhost:3000";
+const API_URL = "https://mern-stack-project-rriz.onrender.com";
 
 const api = axios.create({
     baseURL: API_URL,
