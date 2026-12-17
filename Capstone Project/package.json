@@ -177,7 +177,7 @@
     "client": "npm run dev --prefix Frontend",
     "dev": "concurrently \"npm run server\" \"npm run client\"",
      "start": "node Backend/index.js",
-  "build": "npm install --prefix Frontend && npm run build --prefix Frontend"
+   "build": "npm install --prefix Frontend --include=dev && npm run build --prefix Frontend"
   },
   "keywords": [],
   "author": "",
