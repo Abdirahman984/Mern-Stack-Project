@@ -1,0 +1,39 @@
+# ---------------------------------------------
+# Secrets: NEVER commit these (passwords, API keys, JWT secret)
+# ---------------------------------------------
+.env
+.env.*
+!.env.example
+
+# ---------------------------------------------
+# Dependencies: anyone can rebuild this with "npm install"
+# ---------------------------------------------
+node_modules/
+
+# ---------------------------------------------
+# Logs: debug output your tools write while running
+# ---------------------------------------------
+logs/
+*.log
+npm-debug.log*
+
+# ---------------------------------------------
+# Temporary uploads (only if multer saves files locally before Cloudinary)
+# Remove this line if you have no such folder
+# ---------------------------------------------
+uploads/
+
+# ---------------------------------------------
+# Editor and system files: personal to your computer
+# ---------------------------------------------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ---------------------------------------------
+# Test coverage and build output (if you add them later)
+# ---------------------------------------------
+coverage/
+dist/
+build/
